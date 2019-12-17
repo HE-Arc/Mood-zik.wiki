@@ -1,7 +1,7 @@
 # Conception
 ## Diagrammes
-**Use-case**
+### Use-case
 ![Use-case](use_case.JPG)
 
-**Database**
-![](database.jpg)
+### Database
+![Database](database.jpg)
