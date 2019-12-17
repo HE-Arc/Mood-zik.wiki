@@ -4,4 +4,4 @@
 ![Use-case](use_case.JPG)
 
 **Database**
-![Database](database.png)
+![Database](database.JPG)
