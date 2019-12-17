@@ -19,7 +19,8 @@
 * Le rendre responsive
 * Design actuel assez peu élaboré -> modifier en fonction des idées vues lors du WorkShop sur le web design
 * Message d'erreur 
-** Exemple
+** Exemple : lorsque l'utilisateur ne sélectionne pas la bonne musique, il est redirigé sur même page mais pas de message d'erreur
+** Exemple: lorsque l'utilisateur ajoute un post déjà dans sa playlist, il est redirigé sur sa playlist (sans reajout du post), mais pas de message pour l'utilsateur
 ### Fonctionnalités
 * Possibilité pour un utilisateur d'avoir plusieurs playlists
 * Modifications des profils
@@ -29,8 +30,4 @@
 * Accès au bases de données (pas terrible) -> utiliser Eloquent
 * Moins de code métier dans les contrôleurs 
 ### Bugs
-**Problème**
-* Lors de l'ajout d'un post, le champ de sélection de la musique doit contenir une musique étant dans la base de donnée sinon crash
-**Solution** (de dernière minute)
-* Le bouton d'ajout est bloqué si le champ ne correspond pas à une musique.
-* Blocage du bouton fait en JS avec un event listener sur le champ réajissant au focus du champ (il est possible de devoir jouer avec le focus du champ afin de pouvoir ajouter un post)
+* Tous les bugs connus ont pu être réglés
