@@ -18,6 +18,8 @@
 ### Design
 * Le rendre responsive
 * Design actuel assez peu élaboré -> modifier en fonction des idées vues lors du WorkShop sur le web design
+* Message d'erreur 
+** Exemple
 ### Fonctionnalités
 * Possibilité pour un utilisateur d'avoir plusieurs playlists
 * Modifications des profils
